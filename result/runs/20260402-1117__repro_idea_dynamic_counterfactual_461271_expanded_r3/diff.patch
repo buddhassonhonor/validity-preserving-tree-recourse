@@ -1,0 +1,105 @@
+--- a/config.yaml
++++ b/config.yaml
+@@ -0,0 +1,36 @@
++idea_id: idea_counterfactual_projection
++evaluated_idea_id: idea_dynamic_counterfactual_461271
++mode: expanded
++seeds:
++- 7
++- 13
++- 19
++- 29
++- 37
++depths:
++- 3
++- 4
++methods:
++- nn_positive_train
++- leaf_box_projection
++- leaf_box_no_cache
++- leaf_centroid
++projection_blend_alpha: 0.9298883909049218
++projection_repair_steps: 8
++projection_vectorized: true
++dynamic_profile:
++  is_dynamic: true
++  domain_tag: counterfactual
++  variant_idx: 1
++  variant_name: Curriculum-weighted dual-objective scheduler
++  fairness_info_weight: 0.3330055765554094
++  counterfactual_blend_alpha: 0.9298883909049218
++  privacy_base_offset: 0.609561191728402
++  privacy_purity_gain: 0.6474847143538072
++  privacy_fair_gain: 0.3202172105336559
++  privacy_logit_temperature: 0.9357104242975625
++  privacy_group_shift: 0.09464543259323774
++  federated_topk_scale: 1.0115714113331598
++  federated_hash_scale: 0.9568448137627282
++  federated_guard_band: 1
++  federated_calibration_blend: 0.05035784886858012
+
+--- a/commands.sh
++++ b/commands.sh
+@@ -0,0 +1,5 @@
++#!/usr/bin/env bash
++# launcher
++python script\mve\reproduce_candidate.py --idea idea_dynamic_counterfactual_461271 --mode expanded --source-run 20260312-0022__idea_dynamic_counterfactual_461271_expanded
++# run mode
++expanded
+
+--- a/metrics.jsonl
++++ b/metrics.jsonl
+@@ -0,0 +1,50 @@
++{"type": "trial", "seed": 7, "depth": 3, "method": "nn_positive_train", "n_queries": 77, "valid_rate": 1.0, "mean_cost": 599.7449799754389, "runtime_sec": 0.003483799984678626}
++{"type": "trial", "seed": 7, "depth": 3, "method": "leaf_box_projection", "n_queries": 77, "valid_rate": 1.0, "mean_cost": 22.03937357037928, "runtime_sec": 0.007744099944829941}
++{"type": "trial", "seed": 7, "depth": 3, "method": "leaf_box_no_cache", "n_queries": 77, "valid_rate": 0.5844155844155844, "mean_cost": 0.04729600054955483, "runtime_sec": 0.00629280018620193}
++{"type": "trial", "seed": 7, "depth": 3, "method": "leaf_centroid", "n_queries": 77, "valid_rate": 1.0, "mean_cost": 619.8107236430308, "runtime_sec": 0.004841899964958429}
++{"type": "trial", "seed": 7, "depth": 4, "method": "nn_positive_train", "n_queries": 76, "valid_rate": 1.0, "mean_cost": 608.4583441693568, "runtime_sec": 0.003308699931949377}
++{"type": "trial", "seed": 7, "depth": 4, "method": "leaf_box_projection", "n_queries": 76, "valid_rate": 1.0, "mean_cost": 498.9650699665473, "runtime_sec": 0.026042599929496646}
++{"type": "trial", "seed": 7, "depth": 4, "method": "leaf_box_no_cache", "n_queries": 76, "valid_rate": 0.09210526315789473, "mean_cost": 0.017886643355148175, "runtime_sec": 0.009862700011581182}
++{"type": "trial", "seed": 7, "depth": 4, "method": "leaf_centroid", "n_queries": 76, "valid_rate": 1.0, "mean_cost": 625.9181443354421, "runtime_sec": 0.005671099992468953}
++{"type": "trial", "seed": 13, "depth": 3, "method": "nn_positive_train", "n_queries": 70, "valid_rate": 1.0, "mean_cost": 595.3229341965094, "runtime_sec": 0.0030010000336915255}
++{"type": "trial", "seed": 13, "depth": 3, "method": "leaf_box_projection", "n_queries": 70, "valid_rate": 1.0, "mean_cost": 47.45342633414017, "runtime_sec": 0.009421800030395389}
++{"type": "trial", "seed": 13, "depth": 3, "method": "leaf_box_no_cache", "n_queries": 70, "valid_rate": 0.07142857142857142, "mean_cost": 0.0222199992609024, "runtime_sec": 0.004301000153645873}
++{"type": "trial", "seed": 13, "depth": 3, "method": "leaf_centroid", "n_queries": 70, "valid_rate": 1.0, "mean_cost": 614.7057326245701, "runtime_sec": 0.004011299926787615}
++{"type": "trial", "seed": 13, "depth": 4, "method": "nn_positive_train", "n_queries": 74, "valid_rate": 1.0, "mean_cost": 565.0070545754545, "runtime_sec": 0.0030605001375079155}
++{"type": "trial", "seed": 13, "depth": 4, "method": "leaf_box_projection", "n_queries": 74, "valid_rate": 1.0, "mean_cost": 45.21665121063043, "runtime_sec": 0.009166399948298931}
++{"type": "trial", "seed": 13, "depth": 4, "method": "leaf_box_no_cache", "n_queries": 74, "valid_rate": 0.12162162162162163, "mean_cost": 0.023703450843733074, "runtime_sec": 0.006304200040176511}
++{"type": "trial", "seed": 13, "depth": 4, "method": "leaf_centroid", "n_queries": 74, "valid_rate": 1.0, "mean_cost": 573.0704023694673, "runtime_sec": 0.0047300998121500015}
++{"type": "trial", "seed": 19, "depth": 3, "method": "nn_positive_train", "n_queries": 76, "valid_rate": 1.0, "mean_cost": 406.98419417147, "runtime_sec": 0.0031931998673826456}
++{"type": "trial", "seed": 19, "depth": 3, "method": "leaf_box_projection", "n_queries": 76, "valid_rate": 1.0, "mean_cost": 0.05016177742559659, "runtime_sec": 0.006029600044712424}
++{"type": "trial", "seed": 19, "depth": 3, "method": "leaf_box_no_cache", "n_queries": 76, "valid_rate": 1.0, "mean_cost": 0.05016177742559659, "runtime_sec": 0.006370999850332737}
++{"type": "trial", "seed": 19, "depth": 3, "method": "leaf_centroid", "n_queries": 76, "valid_rate": 1.0, "mean_cost": 548.6580111038639, "runtime_sec": 0.005027799867093563}
++{"type": "trial", "seed": 19, "depth": 4, "method": "nn_positive_train", "n_queries": 73, "valid_rate": 1.0, "mean_cost": 416.1111228263017, "runtime_sec": 0.003159599844366312}
++{"type": "trial", "seed": 19, "depth": 4, "method": "leaf_box_projection", "n_queries": 73, "valid_rate": 1.0, "mean_cost": 0.10603132152350946, "runtime_sec": 0.0047306998167186975}
++{"type": "trial", "seed": 19, "depth": 4, "method": "leaf_box_no_cache", "n_queries": 73, "valid_rate": 0.9863013698630136, "mean_cost": 0.049452223213165995, "runtime_sec": 0.009895100025460124}
++{"type": "trial", "seed": 19, "depth": 4, "method": "leaf_centroid", "n_queries": 73, "valid_rate": 1.0, "mean_cost": 537.897093912308, "runtime_sec": 0.005486200097948313}
++{"type": "trial", "seed": 29, "depth": 3, "method": "nn_positive_train", "n_queries": 82, "valid_rate": 1.0, "mean_cost": 365.16650979081675, "runtime_sec": 0.0034554998856037855}
++{"type": "trial", "seed": 29, "depth": 3, "method": "leaf_box_projection", "n_queries": 82, "valid_rate": 1.0, "mean_cost": 2.275121198752644, "runtime_sec": 0.005482099950313568}
++{"type": "trial", "seed": 29, "depth": 3, "method": "leaf_box_no_cache", "n_queries": 82, "valid_rate": 0.975609756097561, "mean_cost": 2.261856493975788, "runtime_sec": 0.006216800073161721}
++{"type": "trial", "seed": 29, "depth": 3, "method": "leaf_centroid", "n_queries": 82, "valid_rate": 1.0, "mean_cost": 598.2223829160388, "runtime_sec": 0.005372500047087669}
++{"type": "trial", "seed": 29, "depth": 4, "method": "nn_positive_train", "n_queries": 75, "valid_rate": 1.0, "mean_cost": 394.21717329286577, "runtime_sec": 0.0032414000015705824}
++{"type": "trial", "seed": 29, "depth": 4, "method": "leaf_box_projection", "n_queries": 75, "valid_rate": 1.0, "mean_cost": 0.11346200076118866, "runtime_sec": 0.005480499938130379}
++{"type": "trial", "seed": 29, "depth": 4, "method": "leaf_box_no_cache", "n_queries": 75, "valid_rate": 0.9733333333333334, "mean_cost": 0.03970179832103363, "runtime_sec": 0.009369000094011426}
++{"type": "trial", "seed": 29, "depth": 4, "method": "leaf_centroid", "n_queries": 75, "valid_rate": 1.0, "mean_cost": 602.7346720113078, "runtime_sec": 0.005672500003129244}
++{"type": "trial", "seed": 37, "depth": 3, "method": "nn_positive_train", "n_queries": 66, "valid_rate": 1.0, "mean_cost": 470.58748920948, "runtime_sec": 0.0031117000617086887}
++{"type": "trial", "seed": 37, "depth": 3, "method": "leaf_box_projection", "n_queries": 66, "valid_rate": 1.0, "mean_cost": 0.0699862140898813, "runtime_sec": 0.004490500083193183}
++{"type": "trial", "seed": 37, "depth": 3, "method": "leaf_box_no_cache", "n_queries": 66, "valid_rate": 1.0, "mean_cost": 0.0699862140898813, "runtime_sec": 0.0071967002004384995}
++{"type": "trial", "seed": 37, "depth": 3, "method": "leaf_centroid", "n_queries": 66, "valid_rate": 1.0, "mean_cost": 611.7239340541571, "runtime_sec": 0.004830599995329976}
++{"type": "trial", "seed": 37, "depth": 4, "method": "nn_positive_train", "n_queries": 74, "valid_rate": 1.0, "mean_cost": 423.58879623244076, "runtime_sec": 0.0033774999901652336}
++{"type": "trial", "seed": 37, "depth": 4, "method": "leaf_box_projection", "n_queries": 74, "valid_rate": 1.0, "mean_cost": 0.101753491325166, "runtime_sec": 0.005745999980717897}
++{"type": "trial", "seed": 37, "depth": 4, "method": "leaf_box_no_cache", "n_queries": 74, "valid_rate": 0.9864864864864865, "mean_cost": 0.06374584886732468, "runtime_sec": 0.007633900037035346}
++{"type": "trial", "seed": 37, "depth": 4, "method": "leaf_centroid", "n_queries": 74, "valid_rate": 1.0, "mean_cost": 563.19630556683, "runtime_sec": 0.005109200021252036}
++{"type": "summary", "depth": 3, "method": "leaf_box_no_cache", "avg_valid_rate": 0.7262907823883433, "avg_mean_cost": 0.4903040970603447, "avg_runtime_sec": 0.006075660092756152, "num_trials": 5}
++{"type": "summary", "depth": 3, "method": "leaf_box_projection", "avg_valid_rate": 1.0, "avg_mean_cost": 14.377613818957514, "avg_runtime_sec": 0.006633620010688901, "num_trials": 5}
++{"type": "summary", "depth": 3, "method": "leaf_centroid", "avg_valid_rate": 1.0, "avg_mean_cost": 598.6241568683321, "avg_runtime_sec": 0.00481681996025145, "num_trials": 5}
++{"type": "summary", "depth": 3, "method": "nn_positive_train", "avg_valid_rate": 1.0, "avg_mean_cost": 487.56122146874293, "avg_runtime_sec": 0.0032490399666130544, "num_trials": 5}
++{"type": "summary", "depth": 4, "method": "leaf_box_no_cache", "avg_valid_rate": 0.6319696148924699, "avg_mean_cost": 0.03889799292008111, "avg_runtime_sec": 0.008612980041652918, "num_trials": 5}
++{"type": "summary", "depth": 4, "method": "leaf_box_projection", "avg_valid_rate": 1.0, "avg_mean_cost": 108.9005935981575, "avg_runtime_sec": 0.01023323992267251, "num_trials": 5}
++{"type": "summary", "depth": 4, "method": "leaf_centroid", "avg_valid_rate": 1.0, "avg_mean_cost": 580.5633236390711, "avg_runtime_sec": 0.005333819985389709, "num_trials": 5}
++{"type": "summary", "depth": 4, "method": "nn_positive_train", "avg_valid_rate": 1.0, "avg_mean_cost": 481.4764982192839, "avg_runtime_sec": 0.003229539981111884, "num_trials": 5}
++{"type": "comparison", "depth": 3, "cost_reduction": 0.970511162114891, "valid_rate_delta": 0.0, "runtime_delta": 0.0033845800440758466, "runtime_ratio": 2.0417169621967086}
++{"type": "comparison", "depth": 4, "cost_reduction": 0.7738195031306393, "valid_rate_delta": 0.0, "runtime_delta": 0.007003699941560625, "runtime_ratio": 3.1686370141017273}
+
+# source fingerprints (non-git fallback)
+script/mve/exploration_mode.py sha256=5dbb16ad624036feb857034682c4490d3870f5b2d8ba41fcf837e6ac8c0f9c6f size_bytes=138000

@@ -1,0 +1,125 @@
+dataset,seed,depth,constraint,eval_split,method,query_index,num_changed_features,changed_features
+german,7,5,flexible,overall,leaf_box_projection_portfolio_oracle,19,4,credit_amount:-2.634 | existing_credits:0.848 | installment_rate:1.659 | residence_since:-0.713
+german,7,5,flexible,shift,leaf_box_projection_portfolio_oracle,19,4,credit_amount:-2.634 | existing_credits:0.848 | installment_rate:1.659 | residence_since:-0.713
+german,7,5,core,overall,leaf_box_projection_portfolio_oracle,19,3,credit_amount:-2.786 | existing_credits:0.499 | installment_rate:1.524
+german,7,5,core,shift,leaf_box_projection_portfolio_oracle,19,3,credit_amount:-2.786 | existing_credits:0.499 | installment_rate:1.524
+german,7,5,strict,overall,leaf_box_projection_portfolio_oracle,19,2,credit_amount:-2.634 | installment_rate:1.659
+german,7,5,strict,shift,leaf_box_projection_portfolio_oracle,19,2,credit_amount:-2.634 | installment_rate:1.659
+german,13,3,flexible,overall,leaf_box_projection_portfolio_oracle,46,1,credit_amount:-0.046
+german,13,3,flexible,shift,leaf_box_projection_portfolio_oracle,322,1,credit_amount:1.222
+german,13,3,core,overall,leaf_box_projection_portfolio_oracle,46,1,credit_amount:-0.046
+german,13,3,core,shift,leaf_box_projection_portfolio_oracle,322,1,credit_amount:1.222
+german,13,3,strict,overall,leaf_box_projection_portfolio_oracle,46,1,credit_amount:-0.040
+german,13,3,strict,shift,leaf_box_projection_portfolio_oracle,322,1,credit_amount:1.222
+german,13,4,flexible,overall,leaf_box_projection_portfolio_oracle,46,1,credit_amount:-0.046
+german,13,4,core,overall,leaf_box_projection_portfolio_oracle,46,1,credit_amount:-0.046
+german,13,4,strict,overall,leaf_box_projection_portfolio_oracle,46,1,credit_amount:-0.040
+german,13,5,flexible,overall,leaf_box_projection_portfolio_oracle,3,1,credit_amount:2.277
+german,13,5,flexible,shift,leaf_box_projection_portfolio_oracle,3,1,credit_amount:2.277
+german,13,5,core,overall,leaf_box_projection_portfolio_oracle,3,1,credit_amount:2.277
+german,13,5,core,shift,leaf_box_projection_portfolio_oracle,3,1,credit_amount:2.277
+german,13,5,strict,overall,leaf_box_projection_portfolio_oracle,3,1,credit_amount:2.277
+german,13,5,strict,shift,leaf_box_projection_portfolio_oracle,3,1,credit_amount:2.277
+german,19,4,flexible,overall,leaf_box_projection_portfolio_oracle,240,1,credit_amount:-0.523
+german,19,4,core,overall,leaf_box_projection_portfolio_oracle,240,1,credit_amount:-0.523
+german,19,4,strict,overall,leaf_box_projection_portfolio_oracle,240,1,credit_amount:-0.523
+german,19,5,flexible,overall,leaf_box_projection_portfolio_oracle,19,1,credit_amount:0.082
+german,19,5,flexible,shift,leaf_box_projection_portfolio_oracle,94,1,credit_amount:0.227
+german,19,5,core,overall,leaf_box_projection_portfolio_oracle,19,1,credit_amount:0.082
+german,19,5,core,shift,leaf_box_projection_portfolio_oracle,94,1,credit_amount:0.227
+german,19,5,strict,overall,leaf_box_projection_portfolio_oracle,19,1,credit_amount:0.082
+german,19,5,strict,shift,leaf_box_projection_portfolio_oracle,94,1,credit_amount:0.227
+german,29,3,flexible,overall,leaf_box_projection_portfolio_oracle,3,1,credit_amount:0.131
+german,29,3,flexible,shift,leaf_box_projection_portfolio_oracle,3,1,credit_amount:0.131
+german,29,3,core,overall,leaf_box_projection_portfolio_oracle,3,1,credit_amount:0.131
+german,29,3,core,shift,leaf_box_projection_portfolio_oracle,3,1,credit_amount:0.131
+german,29,3,strict,overall,leaf_box_projection_portfolio_oracle,3,1,credit_amount:0.131
+german,29,3,strict,shift,leaf_box_projection_portfolio_oracle,3,1,credit_amount:0.131
+german,29,4,flexible,overall,leaf_box_projection_portfolio_oracle,3,1,credit_amount:0.131
+german,29,4,flexible,shift,leaf_box_projection_portfolio_oracle,3,1,credit_amount:0.131
+german,29,4,core,overall,leaf_box_projection_portfolio_oracle,3,1,credit_amount:0.131
+german,29,4,core,shift,leaf_box_projection_portfolio_oracle,3,1,credit_amount:0.131
+german,29,4,strict,overall,leaf_box_projection_portfolio_oracle,3,1,credit_amount:0.131
+german,29,4,strict,shift,leaf_box_projection_portfolio_oracle,3,1,credit_amount:0.131
+german,29,5,flexible,overall,leaf_box_projection_portfolio_oracle,3,1,credit_amount:0.131
+german,29,5,flexible,shift,leaf_box_projection_portfolio_oracle,3,1,credit_amount:0.131
+german,29,5,core,overall,leaf_box_projection_portfolio_oracle,3,1,credit_amount:0.131
+german,29,5,core,shift,leaf_box_projection_portfolio_oracle,3,1,credit_amount:0.131
+german,29,5,strict,overall,leaf_box_projection_portfolio_oracle,3,1,credit_amount:0.131
+german,29,5,strict,shift,leaf_box_projection_portfolio_oracle,3,1,credit_amount:0.131
+german,37,3,flexible,overall,leaf_box_projection_portfolio_oracle,27,1,credit_amount:-0.925
+german,37,3,flexible,shift,leaf_box_projection_portfolio_oracle,254,1,credit_amount:-1.448
+german,37,3,core,overall,leaf_box_projection_portfolio_oracle,27,1,credit_amount:-0.925
+german,37,3,core,shift,leaf_box_projection_portfolio_oracle,254,1,credit_amount:-1.448
+german,37,3,strict,overall,leaf_box_projection_portfolio_oracle,27,1,credit_amount:-0.925
+german,37,3,strict,shift,leaf_box_projection_portfolio_oracle,254,1,credit_amount:-1.448
+german,37,4,flexible,overall,leaf_box_projection_portfolio_oracle,4,1,credit_amount:1.631
+german,37,4,flexible,shift,leaf_box_projection_portfolio_oracle,4,1,credit_amount:1.631
+german,37,4,core,overall,leaf_box_projection_portfolio_oracle,4,1,credit_amount:1.631
+german,37,4,core,shift,leaf_box_projection_portfolio_oracle,4,1,credit_amount:1.631
+german,37,4,strict,overall,leaf_box_projection_portfolio_oracle,4,1,credit_amount:1.631
+german,37,4,strict,shift,leaf_box_projection_portfolio_oracle,4,1,credit_amount:1.631
+german,37,5,flexible,overall,leaf_box_projection_portfolio_oracle,10,1,credit_amount:-0.034
+german,37,5,flexible,shift,leaf_box_projection_portfolio_oracle,254,1,credit_amount:-1.448
+german,37,5,core,overall,leaf_box_projection_portfolio_oracle,10,1,credit_amount:-0.034
+german,37,5,core,shift,leaf_box_projection_portfolio_oracle,254,1,credit_amount:-1.448
+german,37,5,strict,overall,leaf_box_projection_portfolio_oracle,10,1,credit_amount:-0.034
+german,37,5,strict,shift,leaf_box_projection_portfolio_oracle,254,1,credit_amount:-1.448
+breast_cancer,7,3,flexible,overall,leaf_box_projection_portfolio_oracle,15,10,mean area:-0.075 | mean compactness:-0.019 | mean concave points:-1.089 | mean concavity:-0.103 | mean fractal dimension:0.019 | mean perimeter:-0.065 | mean radius:-0.065 | mean smoothness:-0.032 | mean symmetry:-0.044 | mean texture:-0.106
+breast_cancer,7,3,flexible,shift,leaf_box_projection_portfolio_oracle,15,10,mean area:-0.075 | mean compactness:-0.019 | mean concave points:-1.089 | mean concavity:-0.103 | mean fractal dimension:0.019 | mean perimeter:-0.065 | mean radius:-0.065 | mean smoothness:-0.032 | mean symmetry:-0.044 | mean texture:-0.106
+breast_cancer,7,4,flexible,overall,leaf_box_projection_portfolio_oracle,18,10,mean area:-0.729 | mean compactness:-0.501 | mean concave points:-1.058 | mean concavity:-1.194 | mean fractal dimension:-0.840 | mean perimeter:-0.647 | mean radius:-0.646 | mean smoothness:-0.606 | mean symmetry:-1.757 | mean texture:0.264
+breast_cancer,7,4,flexible,shift,leaf_box_projection_portfolio_oracle,18,10,mean area:-0.729 | mean compactness:-0.501 | mean concave points:-1.058 | mean concavity:-1.194 | mean fractal dimension:-0.840 | mean perimeter:-0.647 | mean radius:-0.646 | mean smoothness:-0.606 | mean symmetry:-1.757 | mean texture:0.264
+breast_cancer,7,5,flexible,overall,leaf_box_projection_portfolio_oracle,1,10,mean area:-0.061 | mean compactness:-0.349 | mean concave points:-0.129 | mean concavity:-0.465 | mean fractal dimension:-0.075 | mean perimeter:-0.074 | mean radius:-0.030 | mean smoothness:0.874 | mean symmetry:-0.354 | mean texture:-2.210
+breast_cancer,7,5,flexible,shift,leaf_box_projection_portfolio_oracle,1,10,mean area:-0.061 | mean compactness:-0.349 | mean concave points:-0.129 | mean concavity:-0.465 | mean fractal dimension:-0.075 | mean perimeter:-0.074 | mean radius:-0.030 | mean smoothness:0.874 | mean symmetry:-0.354 | mean texture:-2.210
+breast_cancer,13,4,flexible,overall,leaf_box_projection_portfolio_oracle,140,10,mean area:0.009 | mean compactness:0.013 | mean concave points:-0.026 | mean concavity:0.012 | mean fractal dimension:0.000 | mean perimeter:0.012 | mean radius:0.010 | mean smoothness:-0.034 | mean symmetry:0.026 | mean texture:-0.045
+breast_cancer,13,5,flexible,overall,leaf_box_projection_portfolio_oracle,88,1,mean concave points:0.001
+breast_cancer,19,3,flexible,overall,leaf_box_projection_portfolio_oracle,0,2,mean compactness:-2.677 | mean texture:-1.401
+breast_cancer,19,3,flexible,shift,leaf_box_projection_portfolio_oracle,0,2,mean compactness:-2.677 | mean texture:-1.401
+breast_cancer,19,3,core,overall,leaf_box_projection_portfolio_oracle,0,2,mean compactness:-2.677 | mean texture:-1.401
+breast_cancer,19,3,core,shift,leaf_box_projection_portfolio_oracle,0,2,mean compactness:-2.677 | mean texture:-1.401
+breast_cancer,19,3,strict,overall,leaf_box_projection_portfolio_oracle,4,1,mean texture:-0.548
+breast_cancer,19,3,strict,shift,leaf_box_projection_portfolio_oracle,4,1,mean texture:-0.548
+breast_cancer,19,4,flexible,overall,leaf_box_projection_portfolio_oracle,4,1,mean texture:-0.548
+breast_cancer,19,4,flexible,shift,leaf_box_projection_portfolio_oracle,4,1,mean texture:-0.548
+breast_cancer,19,4,core,overall,leaf_box_projection_portfolio_oracle,4,1,mean texture:-0.548
+breast_cancer,19,4,core,shift,leaf_box_projection_portfolio_oracle,4,1,mean texture:-0.548
+breast_cancer,19,4,strict,overall,leaf_box_projection_portfolio_oracle,4,1,mean texture:-0.548
+breast_cancer,19,4,strict,shift,leaf_box_projection_portfolio_oracle,4,1,mean texture:-0.548
+breast_cancer,19,5,flexible,overall,leaf_box_projection_portfolio_oracle,4,1,mean texture:-0.548
+breast_cancer,19,5,flexible,shift,leaf_box_projection_portfolio_oracle,4,1,mean texture:-0.548
+breast_cancer,19,5,core,overall,leaf_box_projection_portfolio_oracle,4,1,mean texture:-0.548
+breast_cancer,19,5,core,shift,leaf_box_projection_portfolio_oracle,4,1,mean texture:-0.548
+breast_cancer,19,5,strict,overall,leaf_box_projection_portfolio_oracle,4,1,mean texture:-0.548
+breast_cancer,19,5,strict,shift,leaf_box_projection_portfolio_oracle,4,1,mean texture:-0.548
+breast_cancer,29,3,flexible,overall,leaf_box_projection_portfolio_oracle,0,1,mean concave points:-1.034
+breast_cancer,29,3,flexible,shift,leaf_box_projection_portfolio_oracle,0,1,mean concave points:-1.034
+breast_cancer,29,3,core,overall,leaf_box_projection_portfolio_oracle,5,6,mean area:-0.624 | mean compactness:0.073 | mean concavity:0.032 | mean perimeter:-0.737 | mean radius:-0.788 | mean texture:-1.688
+breast_cancer,29,3,core,shift,leaf_box_projection_portfolio_oracle,180,6,mean area:-0.609 | mean compactness:0.537 | mean concavity:0.444 | mean perimeter:-0.517 | mean radius:-0.612 | mean texture:-1.737
+breast_cancer,29,3,strict,overall,leaf_box_projection_portfolio_oracle,5,4,mean area:-0.624 | mean perimeter:-0.737 | mean radius:-0.788 | mean texture:-1.688
+breast_cancer,29,3,strict,shift,leaf_box_projection_portfolio_oracle,180,4,mean area:-0.609 | mean perimeter:-0.517 | mean radius:-0.612 | mean texture:-1.737
+breast_cancer,29,4,flexible,overall,leaf_box_projection_portfolio_oracle,0,1,mean concave points:-1.034
+breast_cancer,29,4,flexible,shift,leaf_box_projection_portfolio_oracle,0,1,mean concave points:-1.034
+breast_cancer,29,4,core,overall,leaf_box_projection_portfolio_oracle,198,6,mean area:0.067 | mean compactness:-0.399 | mean concavity:0.222 | mean perimeter:0.038 | mean radius:0.063 | mean texture:-0.347
+breast_cancer,29,4,strict,overall,leaf_box_projection_portfolio_oracle,198,4,mean area:0.067 | mean perimeter:0.038 | mean radius:0.063 | mean texture:-0.347
+breast_cancer,29,5,flexible,overall,leaf_box_projection_portfolio_oracle,0,1,mean concave points:-1.034
+breast_cancer,29,5,flexible,shift,leaf_box_projection_portfolio_oracle,0,1,mean concave points:-1.034
+breast_cancer,29,5,core,overall,leaf_box_projection_portfolio_oracle,191,6,mean area:-0.030 | mean compactness:0.261 | mean concavity:-0.358 | mean perimeter:-0.014 | mean radius:-0.004 | mean texture:-0.441
+breast_cancer,29,5,strict,overall,leaf_box_projection_portfolio_oracle,191,4,mean area:0.005 | mean perimeter:0.008 | mean radius:0.009 | mean texture:-0.025
+breast_cancer,37,3,flexible,overall,leaf_box_projection_portfolio_oracle,27,1,mean texture:-0.667
+breast_cancer,37,3,flexible,shift,leaf_box_projection_portfolio_oracle,28,1,mean texture:-2.677
+breast_cancer,37,3,core,overall,leaf_box_projection_portfolio_oracle,27,1,mean texture:-0.667
+breast_cancer,37,3,core,shift,leaf_box_projection_portfolio_oracle,28,1,mean texture:-2.677
+breast_cancer,37,3,strict,overall,leaf_box_projection_portfolio_oracle,27,1,mean texture:-0.667
+breast_cancer,37,3,strict,shift,leaf_box_projection_portfolio_oracle,28,1,mean texture:-2.677
+breast_cancer,37,4,flexible,overall,leaf_box_projection_portfolio_oracle,2,1,mean texture:-6.128
+breast_cancer,37,4,flexible,shift,leaf_box_projection_portfolio_oracle,2,1,mean texture:-6.128
+breast_cancer,37,4,core,overall,leaf_box_projection_portfolio_oracle,2,1,mean texture:-6.128
+breast_cancer,37,4,core,shift,leaf_box_projection_portfolio_oracle,2,1,mean texture:-6.128
+breast_cancer,37,4,strict,overall,leaf_box_projection_portfolio_oracle,2,1,mean texture:-6.128
+breast_cancer,37,4,strict,shift,leaf_box_projection_portfolio_oracle,2,1,mean texture:-6.128
+breast_cancer,37,5,flexible,overall,leaf_box_projection_portfolio_oracle,2,1,mean texture:-6.128
+breast_cancer,37,5,flexible,shift,leaf_box_projection_portfolio_oracle,2,1,mean texture:-6.128
+breast_cancer,37,5,core,overall,leaf_box_projection_portfolio_oracle,2,1,mean texture:-6.128
+breast_cancer,37,5,core,shift,leaf_box_projection_portfolio_oracle,2,1,mean texture:-6.128
+breast_cancer,37,5,strict,overall,leaf_box_projection_portfolio_oracle,2,1,mean texture:-6.128
+breast_cancer,37,5,strict,shift,leaf_box_projection_portfolio_oracle,2,1,mean texture:-6.128

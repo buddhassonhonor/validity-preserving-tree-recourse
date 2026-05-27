@@ -1,0 +1,3 @@
+dataset,depth,constraint,eval_split,no_compatible_leaf_rate,static_valid_rate_diag,static_high_cost_share,dynamic_collapse_rate_after_static,dynamic_repair_recovery_rate,safe_global_accept_rate,safe_group_accept_rate,mean_compatible_positive_leaves
+german,4,core,overall,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+german,4,core_dir,overall,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

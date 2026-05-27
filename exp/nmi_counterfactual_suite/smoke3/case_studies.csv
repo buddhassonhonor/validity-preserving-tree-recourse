@@ -1,0 +1,3 @@
+dataset,seed,depth,constraint,eval_split,method,query_index,num_changed_features,changed_features
+breast_cancer,7,3,flexible,overall,leaf_box_projection_dynamic,15,10,mean area:-0.075 | mean compactness:-0.019 | mean concave points:-1.089 | mean concavity:-0.103 | mean fractal dimension:0.019 | mean perimeter:-0.065 | mean radius:-0.065 | mean smoothness:-0.032 | mean symmetry:-0.044 | mean texture:-0.106
+breast_cancer,7,3,flexible,shift,leaf_box_projection_dynamic,15,10,mean area:-0.075 | mean compactness:-0.019 | mean concave points:-1.089 | mean concavity:-0.103 | mean fractal dimension:0.019 | mean perimeter:-0.065 | mean radius:-0.065 | mean smoothness:-0.032 | mean symmetry:-0.044 | mean texture:-0.106

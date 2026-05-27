@@ -1,0 +1,3 @@
+dataset,seed,depth,constraint,eval_split,num_queries,no_compatible_positive_leaf,static_valid,static_high_cost_ge_1_0,dynamic_invalid_after_valid_static,dynamic_repair_recovered,dynamic_repair_failed,safe_global_accepted,safe_group_accepted,mean_compatible_positive_leaves
+german,7,4,core,overall,32,32,0,0,0,0,0,0,0,0.0
+german,7,4,core_dir,overall,32,32,0,0,0,0,0,0,0,0.0

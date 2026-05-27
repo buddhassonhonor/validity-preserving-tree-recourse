@@ -1,0 +1,17 @@
+left_method,right_method,dataset,depth,constraint,eval_split,num_pairs,mean_valid_rate_delta,wilcoxon_p_valid_rate,mean_cost_delta,mean_coverage_le_1_0_delta,mean_coverage_le_2_0_delta,mean_runtime_ratio,num_seed_wins_on_validity
+leaf_box_projection_static,nn_actionable_group,adult,4,core,overall,1,0.875,1.0,-inf,0.875,0.875,31.605806253857764,1
+leaf_box_projection_static,nn_actionable_group,adult,4,core,shift,1,1.0,1.0,-inf,1.0,1.0,36.12737543642292,1
+leaf_box_projection_static,nn_actionable_group,adult,4,core_dir,overall,1,0.875,1.0,-inf,0.875,0.875,37.45791834886181,1
+leaf_box_projection_static,nn_actionable_group,adult,4,core_dir,shift,1,1.0,1.0,-inf,1.0,1.0,34.14684529112785,1
+leaf_box_projection_static,anchor_line_global,adult,4,core,overall,1,0.84375,1.0,0.5366886181595495,0.84375,0.84375,0.00598213969442332,1
+leaf_box_projection_static,anchor_line_global,adult,4,core,shift,1,0.96875,1.0,0.6180973070592656,0.96875,0.96875,0.006579519645345956,1
+leaf_box_projection_static,anchor_line_global,adult,4,core_dir,overall,1,0.84375,1.0,0.5366886181609893,0.84375,0.84375,0.0073897621140847835,1
+leaf_box_projection_static,anchor_line_global,adult,4,core_dir,shift,1,0.96875,1.0,0.6180973070607074,0.96875,0.96875,0.006296502104128033,1
+leaf_box_projection_static,leaf_centroid_masked,adult,4,core,overall,1,0.28125,1.0,-1.3063469490337216,0.8125,0.59375,0.6869376786413331,1
+leaf_box_projection_static,leaf_centroid_masked,adult,4,core,shift,1,0.15625,1.0,-1.441299759466172,1.0,0.625,0.7585651648360496,1
+leaf_box_projection_static,leaf_centroid_masked,adult,4,core_dir,overall,1,0.28125,1.0,-1.3063469490322817,0.8125,0.59375,0.8517692955587632,1
+leaf_box_projection_static,leaf_centroid_masked,adult,4,core_dir,shift,1,0.15625,1.0,-1.4412997594647303,1.0,0.625,0.7443972046279721,1
+leaf_box_projection_safe_global,leaf_box_projection_static,adult,4,core,overall,1,0.0,1.0,0.0,0.0,0.0,1.7206643715066432,0
+leaf_box_projection_safe_global,leaf_box_projection_static,adult,4,core,shift,1,0.0,1.0,0.0,0.0,0.0,1.7188192146200874,0
+leaf_box_projection_safe_global,leaf_box_projection_static,adult,4,core_dir,overall,1,0.0,1.0,0.0,0.0,0.0,1.5844393158989196,0
+leaf_box_projection_safe_global,leaf_box_projection_static,adult,4,core_dir,shift,1,0.0,1.0,0.0,0.0,0.0,1.7550516901300475,0

@@ -1,0 +1,13 @@
+dataset,depth,constraint,eval_split,baseline,dynamic_valid_rate,baseline_valid_rate,valid_rate_delta,dynamic_mean_cost,baseline_mean_cost,cost_reduction_vs_baseline,dynamic_runtime_ms,baseline_runtime_ms,runtime_ratio
+adult,3,core,overall,nn_actionable_group,0.0,0.0,0.0,inf,inf,nan,1.7963999416679144,0.04299962893128395,41.7771033452096
+adult,3,core,overall,leaf_box_projection_static,0.0,0.0,0.0,inf,inf,nan,1.7963999416679144,1.3652998022735119,1.3157549269959095
+adult,3,core,overall,leaf_box_projection_norepair,0.0,0.0,0.0,inf,inf,nan,1.7963999416679144,0.09939959272742271,18.072508069465332
+adult,3,core,shift,nn_actionable_group,0.0,0.0,0.0,inf,inf,nan,2.0643998868763447,0.04579965025186539,45.07457754641398
+adult,3,core,shift,leaf_box_projection_static,0.0,0.0,0.0,inf,inf,nan,2.0643998868763447,1.4569000340998173,1.4169811507705035
+adult,3,core,shift,leaf_box_projection_norepair,0.0,0.0,0.0,inf,inf,nan,2.0643998868763447,0.11530006304383278,17.904585933240444
+breast_cancer,3,core,overall,nn_actionable_group,0.0,0.0,0.0,inf,inf,nan,0.003100372850894928,0.006600050255656242,0.4697498853494197
+breast_cancer,3,core,overall,leaf_box_projection_static,0.0,0.0,0.0,inf,inf,nan,0.003100372850894928,0.627199886366725,0.004943197405303952
+breast_cancer,3,core,overall,leaf_box_projection_norepair,0.0,0.0,0.0,inf,inf,nan,0.003100372850894928,0.004999805241823196,0.620098724038372
+breast_cancer,3,core,shift,nn_actionable_group,0.0,0.0,0.0,inf,inf,nan,0.0038994476199150085,0.006299931555986404,0.6189666642028235
+breast_cancer,3,core,shift,leaf_box_projection_static,0.0,0.0,0.0,inf,inf,nan,0.0038994476199150085,0.9040997829288244,0.004313072178031918
+breast_cancer,3,core,shift,leaf_box_projection_norepair,0.0,0.0,0.0,inf,inf,nan,0.0038994476199150085,0.005300622433423996,0.7356584380216111

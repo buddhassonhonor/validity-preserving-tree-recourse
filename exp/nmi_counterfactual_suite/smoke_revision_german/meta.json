@@ -1,0 +1,39 @@
+{
+  "run_name": "smoke_revision_german",
+  "datasets": [
+    "german"
+  ],
+  "seeds": [
+    7
+  ],
+  "depths": [
+    4
+  ],
+  "constraints": [
+    "core",
+    "core_dir"
+  ],
+  "eval_splits": [
+    "overall"
+  ],
+  "max_queries": 32,
+  "workers": 1,
+  "idea_id": "idea_dynamic_counterfactual_461271",
+  "dynamic_profile": {
+    "is_dynamic": true,
+    "domain_tag": "counterfactual",
+    "variant_idx": 1,
+    "variant_name": "Curriculum-weighted dual-objective scheduler",
+    "fairness_info_weight": 0.3330055765554094,
+    "counterfactual_blend_alpha": 0.9298883909049218,
+    "privacy_base_offset": 0.609561191728402,
+    "privacy_purity_gain": 0.6474847143538072,
+    "privacy_fair_gain": 0.3202172105336559,
+    "privacy_logit_temperature": 0.9357104242975625,
+    "privacy_group_shift": 0.09464543259323774,
+    "federated_topk_scale": 1.0115714113331598,
+    "federated_hash_scale": 0.9568448137627282,
+    "federated_guard_band": 1,
+    "federated_calibration_blend": 0.05035784886858012
+  }
+}

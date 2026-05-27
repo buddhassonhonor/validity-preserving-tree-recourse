@@ -1,0 +1,5 @@
+dataset,depth,constraint,eval_split,no_compatible_leaf_rate,static_valid_rate_diag,static_high_cost_share,dynamic_collapse_rate_after_static,dynamic_repair_recovery_rate,safe_global_accept_rate,safe_group_accept_rate,mean_compatible_positive_leaves
+adult,4,core,overall,0.125,0.875,0.0,1.0,0.0,0.0,0.0,1.625
+adult,4,core,shift,0.0,1.0,0.0,1.0,0.0,0.0,0.0,2.1875
+adult,4,core_dir,overall,0.125,0.875,0.0,1.0,0.0,0.0,0.0,1.5
+adult,4,core_dir,shift,0.0,1.0,0.0,1.0,0.0,0.0,0.0,2.0

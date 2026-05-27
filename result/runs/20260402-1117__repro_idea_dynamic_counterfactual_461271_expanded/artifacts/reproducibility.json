@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-04-02T11:17:20",
+  "python": "3.13.12 | packaged by Anaconda, Inc. | (main, Feb 24 2026, 16:05:56) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "numpy_version": "2.4.3",
+  "matplotlib_version": "3.10.8",
+  "sklearn_version": "1.8.0",
+  "launcher_command": "python script\\mve\\reproduce_candidate.py --idea idea_dynamic_counterfactual_461271 --mode expanded --source-run 20260312-0022__idea_dynamic_counterfactual_461271_expanded",
+  "mode": "expanded",
+  "idea_id": "idea_counterfactual_projection",
+  "evaluated_idea_id": "idea_dynamic_counterfactual_461271",
+  "seeds": [
+    7,
+    13,
+    19,
+    29,
+    37
+  ],
+  "git_commit": "unknown",
+  "git_branch": "unknown",
+  "git_dirty": null,
+  "source_fingerprints": [
+    {
+      "path": "script/mve/exploration_mode.py",
+      "sha256": "5dbb16ad624036feb857034682c4490d3870f5b2d8ba41fcf837e6ac8c0f9c6f",
+      "size_bytes": 138000
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+# Ignore everything by default
+*
+
+# Allow directories
+!*/
+
+# Allowlist these files and folders
+!.gitignore
+!README.md
+!requirements.txt
+!run_reproduce.ps1
+!run_reproduce.sh
+!script/
+!script/**
+!exp/
+!exp/**
+!figures/
+!figures/**
+!result/
+!result/**
+
+# Ignore python caches and temp files
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd

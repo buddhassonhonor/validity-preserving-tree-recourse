@@ -1,0 +1,91 @@
+{
+  "idea_id": "idea_counterfactual_projection",
+  "mode": "expanded",
+  "signal": "positive",
+  "avg_cost_reduction": 0.8721653326227652,
+  "min_valid_rate_delta": 0.0,
+  "max_runtime_delta": 0.007003699941560625,
+  "max_runtime_ratio": 3.1686370141017273,
+  "comparisons": [
+    {
+      "depth": 3,
+      "cost_reduction": 0.970511162114891,
+      "valid_rate_delta": 0.0,
+      "runtime_delta": 0.0033845800440758466,
+      "runtime_ratio": 2.0417169621967086
+    },
+    {
+      "depth": 4,
+      "cost_reduction": 0.7738195031306393,
+      "valid_rate_delta": 0.0,
+      "runtime_delta": 0.007003699941560625,
+      "runtime_ratio": 3.1686370141017273
+    }
+  ],
+  "summaries": [
+    {
+      "depth": 3,
+      "method": "leaf_box_no_cache",
+      "avg_valid_rate": 0.7262907823883433,
+      "avg_mean_cost": 0.4903040970603447,
+      "avg_runtime_sec": 0.006075660092756152,
+      "num_trials": 5
+    },
+    {
+      "depth": 3,
+      "method": "leaf_box_projection",
+      "avg_valid_rate": 1.0,
+      "avg_mean_cost": 14.377613818957514,
+      "avg_runtime_sec": 0.006633620010688901,
+      "num_trials": 5
+    },
+    {
+      "depth": 3,
+      "method": "leaf_centroid",
+      "avg_valid_rate": 1.0,
+      "avg_mean_cost": 598.6241568683321,
+      "avg_runtime_sec": 0.00481681996025145,
+      "num_trials": 5
+    },
+    {
+      "depth": 3,
+      "method": "nn_positive_train",
+      "avg_valid_rate": 1.0,
+      "avg_mean_cost": 487.56122146874293,
+      "avg_runtime_sec": 0.0032490399666130544,
+      "num_trials": 5
+    },
+    {
+      "depth": 4,
+      "method": "leaf_box_no_cache",
+      "avg_valid_rate": 0.6319696148924699,
+      "avg_mean_cost": 0.03889799292008111,
+      "avg_runtime_sec": 0.008612980041652918,
+      "num_trials": 5
+    },
+    {
+      "depth": 4,
+      "method": "leaf_box_projection",
+      "avg_valid_rate": 1.0,
+      "avg_mean_cost": 108.9005935981575,
+      "avg_runtime_sec": 0.01023323992267251,
+      "num_trials": 5
+    },
+    {
+      "depth": 4,
+      "method": "leaf_centroid",
+      "avg_valid_rate": 1.0,
+      "avg_mean_cost": 580.5633236390711,
+      "avg_runtime_sec": 0.005333819985389709,
+      "num_trials": 5
+    },
+    {
+      "depth": 4,
+      "method": "nn_positive_train",
+      "avg_valid_rate": 1.0,
+      "avg_mean_cost": 481.4764982192839,
+      "avg_runtime_sec": 0.003229539981111884,
+      "num_trials": 5
+    }
+  ]
+}

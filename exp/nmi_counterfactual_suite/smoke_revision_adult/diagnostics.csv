@@ -1,0 +1,5 @@
+dataset,seed,depth,constraint,eval_split,num_queries,no_compatible_positive_leaf,static_valid,static_high_cost_ge_1_0,dynamic_invalid_after_valid_static,dynamic_repair_recovered,dynamic_repair_failed,safe_global_accepted,safe_group_accepted,mean_compatible_positive_leaves
+adult,7,4,core,overall,32,4,28,0,28,0,28,0,0,1.625
+adult,7,4,core,shift,32,0,32,0,32,0,32,0,0,2.1875
+adult,7,4,core_dir,overall,32,4,28,0,28,0,28,0,0,1.5
+adult,7,4,core_dir,shift,32,0,32,0,32,0,32,0,0,2.0

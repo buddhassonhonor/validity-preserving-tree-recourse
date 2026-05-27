@@ -1,0 +1,81 @@
+dataset,seed,depth,constraint,eval_split,method,query_index,num_changed_features,changed_features
+breast_cancer,19,3,core,overall,leaf_box_projection_portfolio_oracle,0,2,mean compactness:-2.677 | mean texture:-1.401
+breast_cancer,19,3,core,shift,leaf_box_projection_portfolio_oracle,0,2,mean compactness:-2.677 | mean texture:-1.401
+breast_cancer,19,4,core,overall,leaf_box_projection_portfolio_oracle,4,1,mean texture:-0.548
+breast_cancer,19,4,core,shift,leaf_box_projection_portfolio_oracle,4,1,mean texture:-0.548
+breast_cancer,19,5,core,overall,leaf_box_projection_portfolio_oracle,4,1,mean texture:-0.548
+breast_cancer,19,5,core,shift,leaf_box_projection_portfolio_oracle,4,1,mean texture:-0.548
+breast_cancer,29,3,core,overall,leaf_box_projection_portfolio_oracle,5,6,mean area:-0.624 | mean compactness:0.073 | mean concavity:0.032 | mean perimeter:-0.737 | mean radius:-0.788 | mean texture:-1.688
+breast_cancer,29,3,core,shift,leaf_box_projection_portfolio_oracle,180,6,mean area:-0.609 | mean compactness:0.537 | mean concavity:0.444 | mean perimeter:-0.517 | mean radius:-0.612 | mean texture:-1.737
+breast_cancer,29,4,core,overall,leaf_box_projection_portfolio_oracle,198,6,mean area:0.067 | mean compactness:-0.399 | mean concavity:0.222 | mean perimeter:0.038 | mean radius:0.063 | mean texture:-0.347
+breast_cancer,29,5,core,overall,leaf_box_projection_portfolio_oracle,191,6,mean area:-0.030 | mean compactness:0.261 | mean concavity:-0.358 | mean perimeter:-0.014 | mean radius:-0.004 | mean texture:-0.441
+breast_cancer,37,3,core,overall,leaf_box_projection_portfolio_oracle,27,1,mean texture:-0.667
+breast_cancer,37,3,core,shift,leaf_box_projection_portfolio_oracle,28,1,mean texture:-2.677
+breast_cancer,37,4,core,overall,leaf_box_projection_portfolio_oracle,2,1,mean texture:-6.128
+breast_cancer,37,4,core,shift,leaf_box_projection_portfolio_oracle,2,1,mean texture:-6.128
+breast_cancer,37,5,core,overall,leaf_box_projection_portfolio_oracle,2,1,mean texture:-6.128
+breast_cancer,37,5,core,shift,leaf_box_projection_portfolio_oracle,2,1,mean texture:-6.128
+bank,7,3,core,overall,leaf_box_projection_portfolio_oracle,7,1,balance:0.644
+bank,7,3,core,shift,leaf_box_projection_portfolio_oracle,56,1,balance:0.638
+bank,7,4,core,overall,leaf_box_projection_portfolio_oracle,7,1,balance:0.644
+bank,7,4,core,shift,leaf_box_projection_portfolio_oracle,56,1,balance:0.638
+bank,7,5,core,overall,leaf_box_projection_portfolio_oracle,56,1,balance:0.638
+bank,7,5,core,shift,leaf_box_projection_portfolio_oracle,56,1,balance:0.638
+bank,13,4,core,overall,leaf_box_projection_portfolio_oracle,0,1,balance:-0.121
+bank,19,5,core,overall,leaf_box_projection_portfolio_oracle,3,1,previous:1.623
+bank,19,5,core,shift,leaf_box_projection_portfolio_oracle,52,1,previous:1.623
+bank,29,5,core,overall,leaf_box_projection_portfolio_oracle,79,1,balance:-0.093
+bank,29,5,core,shift,leaf_box_projection_portfolio_oracle,464,1,balance:-0.498
+bank,37,5,core,overall,leaf_box_projection_portfolio_oracle,33,1,balance:-1.012
+german,7,5,core,overall,leaf_box_projection_portfolio_oracle,19,3,credit_amount:-2.786 | existing_credits:0.499 | installment_rate:1.524
+german,7,5,core,shift,leaf_box_projection_portfolio_oracle,19,3,credit_amount:-2.786 | existing_credits:0.499 | installment_rate:1.524
+german,13,3,core,overall,leaf_box_projection_portfolio_oracle,46,1,credit_amount:-0.046
+german,13,3,core,shift,leaf_box_projection_portfolio_oracle,322,1,credit_amount:1.222
+german,13,4,core,overall,leaf_box_projection_portfolio_oracle,46,1,credit_amount:-0.046
+german,13,5,core,overall,leaf_box_projection_portfolio_oracle,3,1,credit_amount:2.277
+german,13,5,core,shift,leaf_box_projection_portfolio_oracle,3,1,credit_amount:2.277
+german,19,4,core,overall,leaf_box_projection_portfolio_oracle,240,1,credit_amount:-0.523
+german,19,5,core,overall,leaf_box_projection_portfolio_oracle,19,1,credit_amount:0.082
+german,19,5,core,shift,leaf_box_projection_portfolio_oracle,94,1,credit_amount:0.227
+german,29,3,core,overall,leaf_box_projection_portfolio_oracle,3,1,credit_amount:0.131
+german,29,3,core,shift,leaf_box_projection_portfolio_oracle,3,1,credit_amount:0.131
+german,29,4,core,overall,leaf_box_projection_portfolio_oracle,3,1,credit_amount:0.131
+german,29,4,core,shift,leaf_box_projection_portfolio_oracle,3,1,credit_amount:0.131
+german,29,5,core,overall,leaf_box_projection_portfolio_oracle,3,1,credit_amount:0.131
+german,29,5,core,shift,leaf_box_projection_portfolio_oracle,3,1,credit_amount:0.131
+german,37,3,core,overall,leaf_box_projection_portfolio_oracle,27,1,credit_amount:-0.925
+german,37,3,core,shift,leaf_box_projection_portfolio_oracle,254,1,credit_amount:-1.448
+german,37,4,core,overall,leaf_box_projection_portfolio_oracle,4,1,credit_amount:1.631
+german,37,4,core,shift,leaf_box_projection_portfolio_oracle,4,1,credit_amount:1.631
+german,37,5,core,overall,leaf_box_projection_portfolio_oracle,10,1,credit_amount:-0.034
+german,37,5,core,shift,leaf_box_projection_portfolio_oracle,254,1,credit_amount:-1.448
+adult,7,3,core,overall,leaf_box_projection_portfolio_oracle,0,1,capital_gain:0.958
+adult,7,3,core,shift,leaf_box_projection_portfolio_oracle,9,1,capital_gain:0.690
+adult,7,4,core,overall,leaf_box_projection_portfolio_oracle,0,1,capital_gain:0.958
+adult,7,4,core,shift,leaf_box_projection_portfolio_oracle,9,1,capital_gain:0.690
+adult,7,5,core,overall,leaf_box_projection_portfolio_oracle,0,1,capital_gain:0.958
+adult,7,5,core,shift,leaf_box_projection_portfolio_oracle,9,1,capital_gain:0.690
+adult,13,3,core,overall,leaf_box_projection_portfolio_oracle,0,1,capital_gain:0.958
+adult,13,3,core,shift,leaf_box_projection_portfolio_oracle,9,1,capital_gain:0.690
+adult,13,4,core,overall,leaf_box_projection_portfolio_oracle,0,1,capital_gain:0.958
+adult,13,4,core,shift,leaf_box_projection_portfolio_oracle,9,1,capital_gain:0.690
+adult,13,5,core,overall,leaf_box_projection_portfolio_oracle,0,1,capital_gain:0.958
+adult,13,5,core,shift,leaf_box_projection_portfolio_oracle,9,1,capital_gain:0.690
+adult,19,3,core,overall,leaf_box_projection_portfolio_oracle,0,1,capital_gain:0.958
+adult,19,3,core,shift,leaf_box_projection_portfolio_oracle,9,1,capital_gain:0.690
+adult,19,4,core,overall,leaf_box_projection_portfolio_oracle,0,1,capital_gain:0.958
+adult,19,4,core,shift,leaf_box_projection_portfolio_oracle,9,1,capital_gain:0.690
+adult,19,5,core,overall,leaf_box_projection_portfolio_oracle,0,1,capital_gain:0.958
+adult,19,5,core,shift,leaf_box_projection_portfolio_oracle,9,1,capital_gain:0.690
+adult,29,3,core,overall,leaf_box_projection_portfolio_oracle,0,1,capital_gain:0.958
+adult,29,3,core,shift,leaf_box_projection_portfolio_oracle,9,1,capital_gain:0.690
+adult,29,4,core,overall,leaf_box_projection_portfolio_oracle,0,1,capital_gain:0.958
+adult,29,4,core,shift,leaf_box_projection_portfolio_oracle,9,1,capital_gain:0.690
+adult,29,5,core,overall,leaf_box_projection_portfolio_oracle,0,1,capital_gain:0.958
+adult,29,5,core,shift,leaf_box_projection_portfolio_oracle,9,1,capital_gain:0.690
+adult,37,3,core,overall,leaf_box_projection_portfolio_oracle,0,1,capital_gain:0.958
+adult,37,3,core,shift,leaf_box_projection_portfolio_oracle,9,1,capital_gain:0.690
+adult,37,4,core,overall,leaf_box_projection_portfolio_oracle,0,1,capital_gain:0.958
+adult,37,4,core,shift,leaf_box_projection_portfolio_oracle,9,1,capital_gain:0.690
+adult,37,5,core,overall,leaf_box_projection_portfolio_oracle,0,1,capital_gain:0.958
+adult,37,5,core,shift,leaf_box_projection_portfolio_oracle,9,1,capital_gain:0.690

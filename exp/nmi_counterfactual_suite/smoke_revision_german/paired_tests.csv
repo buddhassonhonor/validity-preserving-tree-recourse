@@ -1,0 +1,9 @@
+left_method,right_method,dataset,depth,constraint,eval_split,num_pairs,mean_valid_rate_delta,wilcoxon_p_valid_rate,mean_cost_delta,mean_coverage_le_1_0_delta,mean_coverage_le_2_0_delta,mean_runtime_ratio,num_seed_wins_on_validity
+leaf_box_projection_static,nn_actionable_group,german,4,core,overall,1,0.0,1.0,nan,0.0,0.0,10.770763239220662,0
+leaf_box_projection_static,nn_actionable_group,german,4,core_dir,overall,1,0.0,1.0,nan,0.0,0.0,10.079881635835287,0
+leaf_box_projection_static,anchor_line_global,german,4,core,overall,1,0.0,1.0,nan,0.0,0.0,0.002215242397825169,0
+leaf_box_projection_static,anchor_line_global,german,4,core_dir,overall,1,0.0,1.0,nan,0.0,0.0,0.002087145312174502,0
+leaf_box_projection_static,leaf_centroid_masked,german,4,core,overall,1,0.0,1.0,nan,0.0,0.0,0.2248698154292053,0
+leaf_box_projection_static,leaf_centroid_masked,german,4,core_dir,overall,1,0.0,1.0,nan,0.0,0.0,0.21644625379800894,0
+leaf_box_projection_safe_global,leaf_box_projection_static,german,4,core,overall,1,0.0,1.0,nan,0.0,0.0,1.0217892182938082,0
+leaf_box_projection_safe_global,leaf_box_projection_static,german,4,core_dir,overall,1,0.0,1.0,nan,0.0,0.0,1.0215939298417454,0

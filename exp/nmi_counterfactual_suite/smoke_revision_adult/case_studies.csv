@@ -1,0 +1,5 @@
+dataset,seed,depth,constraint,eval_split,method,query_index,num_changed_features,changed_features
+adult,7,4,core,overall,leaf_box_projection_portfolio_oracle,0,1,capital_gain:0.958
+adult,7,4,core,shift,leaf_box_projection_portfolio_oracle,9,1,capital_gain:0.690
+adult,7,4,core_dir,overall,leaf_box_projection_portfolio_oracle,0,3,capital_gain:0.958 | education_num:0.000 | hours_per_week:0.000
+adult,7,4,core_dir,shift,leaf_box_projection_portfolio_oracle,9,3,capital_gain:0.690 | education_num:0.000 | hours_per_week:0.000
